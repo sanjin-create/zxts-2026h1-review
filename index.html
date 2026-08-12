@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<!-- saved from url=(0106)https://picasso-private-1251524319.cos.ap-shanghai.myqcloud.com/dibp/zx-report-v13.html/zx-report-v13.html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中信童书旗舰店 · 2026上半年经营复盘</title>
+<style>
+  :root {
+    --red: #FF2442;
+    --green: #52c41a;
+    --orange: #fa8c16;
+    --blue: #4a90d9;
+    --purple: #722ed1;
+    --cyan: #13c2c2;
+    --text: #1a1a1a;
+    --text2: #666;
+    --text3: #999;
+    --bg: #f5f5f5;
+    --card-bg: #fff;
+    --border: #e8e8e8;
+    --radius: 12px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 1100px; margin: 0 auto; padding: 24px 20px; }
+  .report-header {
+    background: linear-gradient(135deg, #FF2442 0%, #ff6b6b 100%);
+    color: #fff; border-radius: var(--radius); padding: 32px 28px; margin-bottom: 24px;
+  }
+  .report-header h1 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+  .report-header .meta { font-size: 13px; opacity: 0.85; }
+  .section { margin-bottom: 28px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    border-left: 4px solid var(--red); padding-left: 12px; margin-bottom: 16px;
+  }
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px;
+  }
+  .kpi-card {
+    background: var(--card-bg); border-radius: var(--radius); padding: 18px 16px;
+    border: 1px solid var(--border); display: flex; flex-direction: column; gap: 6px;
+  }
+  .kpi-card .label { font-size: 13px; color: var(--text2); }
+  .kpi-card .value { font-size: 28px; font-weight: 700; color: var(--text); line-height: 1.2; }
+  .kpi-card .delta { font-size: 12px; color: var(--text3); }
+  .kpi-card .yoy { font-size: 13px; font-weight: 600; }
+  .card {
+    background: var(--card-bg); border-radius: var(--radius); padding: 20px;
+    border: 1px solid var(--border); margin-bottom: 16px;
+  }
+  .sub-title {
+    font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 4px; font-weight: 400; }
+  .badge-yoy { background: #fff0f0; color: var(--red); }
+  .badge-h2 { background: #f0f5ff; color: var(--blue); }
+  .badge-month { background: #f0fff0; color: var(--green); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; padding: 10px 12px; background: #fafafa; color: var(--text2); font-weight: 600; border-bottom: 1px solid var(--border); }
+  th.num { text-align: right; }
+  td { padding: 10px 12px; border-bottom: 1px solid #f5f5f5; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.metric-name { font-weight: 600; color: var(--text); }
+  tr:last-child td { border-bottom: none; }
+  .chart-wrap { margin: 8px 0; text-align: center; }
+  .chart-caption { font-size: 12px; color: var(--text3); margin-top: 4px; }
+  .donut-row { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+  .donut-item { text-align: center; }
+  .donut-item .donut-title { font-size: 13px; color: var(--text2); margin-bottom: 4px; }
+  .legend-list { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px; }
+  .legend-item { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--text2); }
+  .legend-dot { width: 10px; height: 10px; border-radius: 2px; }
+  .insight {
+    background: #fffbfa; border-left: 3px solid var(--red); border-radius: 0 8px 8px 0;
+    padding: 14px 16px; margin-top: 16px; font-size: 13px; color: var(--text); line-height: 1.7;
+  }
+  .insight strong { color: var(--red); }
+  .score-row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .score-item {
+    flex: 1; min-width: 120px; background: #fafafa; border-radius: 8px; padding: 10px 12px; text-align: center;
+  }
+  .score-item .score-label { font-size: 12px; color: var(--text2); }
+  .score-item .score-val { font-size: 20px; font-weight: 700; color: var(--text); }
+  .note { font-size: 11px; color: #999; margin-top: 12px; line-height: 1.5; }
+  .footer { text-align: center; font-size: 12px; color: var(--text3); padding: 20px 0; border-top: 1px solid var(--border); margin-top: 20px; }
+  @media (max-width: 768px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .score-row { flex-direction: column; }
+    .donut-row { flex-direction: column; align-items: center; gap: 20px; }
+    table { font-size: 12px; }
+    th, td { padding: 8px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 报告头 -->
+  <div class="report-header">
+    <h1>中信童书旗舰店 · 2026上半年经营复盘</h1>
+    <div class="meta">数据范围：2026年1月-7月 · 对比：2025年1-7月（同期同比）&amp; 2025年6-12月（区间对比） · 数据源：dm_seller_metrics_1d_di</div>
+  </div>
+
+  <!-- ════════ 模块一：经营总览 ════════ -->
+  <div class="section">
+    <div class="section-title">一、经营总览</div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="label">半年累计GMV</div>
+        <div class="value">2226.8万</div>
+        <div class="yoy" style="color:#52c41a">vs 去年同期 +43.9%</div>
+        <div class="delta">去年1-7月 1547.2万</div>
+      </div>
+      <div class="kpi-card">
+        <div class="label">半年购买UV</div>
+        <div class="value">280,837</div>
+        <div class="yoy" style="color:#52c41a">vs 去年同期 +58.4%</div>
+        <div class="delta">去年1-7月 177,339</div>
+      </div>
+      <div class="kpi-card">
+        <div class="label">半年新客数</div>
+        <div class="value">157,683</div>
+        <div class="yoy" style="color:#52c41a">vs 去年同期 +33.3%</div>
+        <div class="delta">新客占比 56.1%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="label">半年曝光UV</div>
+        <div class="value">2385.4万</div>
+        <div class="yoy" style="color:#FF2442">vs 去年同期 -29.8%</div>
+        <div class="delta">去年1-7月 3397.6万</div>
+      </div>
+      <div class="kpi-card">
+        <div class="label">7月粉丝数</div>
+        <div class="value">32.3万</div>
+        <div class="yoy" style="color:#52c41a">vs 去年同期 +38.0%</div>
+        <div class="delta">半年净增 4.0万 · 去年同期 23.4万</div>
+      </div>
+      <div class="kpi-card">
+        <div class="label">客单价</div>
+        <div class="value">79.3</div>
+        <div class="yoy" style="color:#FF2442">vs 去年同期 -9.1%</div>
+        <div class="delta">去年1-7月 87.2元</div>
+      </div>
+    </div>
+
+    <!-- 同比对比表 -->
+    <div class="card">
+      <div class="sub-title">同比去年1-7月 <span class="badge badge-yoy">同期对比</span></div>
+      <table>
+        <thead>
+          <tr><th>指标</th><th class="num">去年1-7月</th><th class="num">今年1-7月</th><th class="num">同比变化</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="metric-name">GMV</td><td class="num">1547.2万</td><td class="num">2226.8万</td><td class="num" style="color:#52c41a">+43.9%</td></tr>
+          <tr><td class="metric-name">购买UV</td><td class="num">177,339</td><td class="num">280,837</td><td class="num" style="color:#52c41a">+58.4%</td></tr>
+          <tr><td class="metric-name">新客数</td><td class="num">118,264</td><td class="num">157,683</td><td class="num" style="color:#52c41a">+33.3%</td></tr>
+          <tr><td class="metric-name">曝光UV</td><td class="num">3397.6万</td><td class="num">2385.4万</td><td class="num" style="color:#FF2442">-29.8%</td></tr>
+          <tr><td class="metric-name">订单数</td><td class="num">191,437</td><td class="num">307,631</td><td class="num" style="color:#52c41a">+60.7%</td></tr>
+          <tr><td class="metric-name">老客数</td><td class="num">59,075</td><td class="num">123,154</td><td class="num" style="color:#52c41a">+108.5%</td></tr>
+          <tr><td class="metric-name">客单价（元）</td><td class="num">87.2</td><td class="num">79.3</td><td class="num" style="color:#FF2442">-9.1%</td></tr>
+          <tr><td class="metric-name">购买转化率</td><td class="num">0.52%</td><td class="num">1.18%</td><td class="num" style="color:#52c41a">+125.6%</td></tr>
+          <tr><td class="metric-name">7月粉丝数</td><td class="num">23.4万</td><td class="num">32.3万</td><td class="num" style="color:#52c41a">+38.0%</td></tr>
+          <tr><td class="metric-name">7月店铺评分</td><td class="num">5.0</td><td class="num">4.7</td><td class="num" style="color:#FF2442">-0.3</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- vs 去年6-12月 -->
+    <div class="card">
+      <div class="sub-title">vs 去年6-12月 <span class="badge badge-h2">区间对比</span></div>
+      <table>
+        <thead>
+          <tr><th>指标</th><th class="num">去年6-12月（7个月）</th><th class="num">今年1-7月（7个月）</th><th class="num">变化</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="metric-name">GMV</td><td class="num">2861.7万</td><td class="num">2226.8万</td><td class="num" style="color:#FF2442">-22.2%</td></tr>
+          <tr><td class="metric-name">购买UV</td><td class="num">342,143</td><td class="num">280,837</td><td class="num" style="color:#FF2442">-17.9%</td></tr>
+          <tr><td class="metric-name">新客数</td><td class="num">226,506</td><td class="num">157,683</td><td class="num" style="color:#FF2442">-30.4%</td></tr>
+          <tr><td class="metric-name">曝光UV</td><td class="num">3275.1万</td><td class="num">2385.4万</td><td class="num" style="color:#FF2442">-27.2%</td></tr>
+          <tr><td class="metric-name">老客数</td><td class="num">115,637</td><td class="num">123,154</td><td class="num" style="color:#52c41a">+6.5%</td></tr>
+          <tr><td class="metric-name">客单价（元）</td><td class="num">83.6</td><td class="num">79.3</td><td class="num" style="color:#FF2442">-5.2%</td></tr>
+          <tr><td class="metric-name">购买转化率</td><td class="num">1.04%</td><td class="num">1.18%</td><td class="num" style="color:#52c41a">+12.7%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 店铺评分 -->
+    <div class="card">
+      <div class="sub-title">7月店铺评分明细</div>
+      <div class="score-row">
+        <div class="score-item"><div class="score-label">店铺总分</div><div class="score-val">4.7</div></div>
+        <div class="score-item"><div class="score-label">商品评分</div><div class="score-val">4.7</div></div>
+        <div class="score-item"><div class="score-label">物流评分</div><div class="score-val">4.8</div></div>
+        <div class="score-item"><div class="score-label">服务评分</div><div class="score-val">4.6</div></div>
+      </div>
+    </div>
+
+    <div class="insight">
+      <strong>总览诊断：</strong>今年1-7月GMV 2226.8万，同比去年1-7月增长 +43.9%，但较去年下半年（6-12月）下降 -22.2%。同比大增的核心原因是去年1-5月处于品牌冷启动期（月均GMV仅221.0万），今年已进入稳定运营期；而环比去年下半年走低，则因去年8-12月有大促季拉动（9月单月786.4万为全年峰值），今年上半年缺少同等量级节点。购买UV同比+58.4%，新客同比+33.3%，均大幅增长，说明今年拉新和成交活跃度确实在提升。但曝光UV同比-29.8%，流量端收缩明显，需关注。店铺评分从去年同期5.0降至4.7，主要受物流评分下滑拖累（4.8），需在履约端重点改善。
+    </div>
+  </div>
+
+  <!-- ════════ 模块二：分载体成交分析 ════════ -->
+  <div class="section">
+    <div class="section-title">二、分载体成交分析</div>
+
+    <!-- 整体渠道对比 -->
+    <div class="card">
+      <div class="sub-title">整体渠道GMV对比 <span class="badge badge-yoy">含同比+区间对比</span></div>
+      <table>
+        <thead>
+          <tr><th>渠道</th><th class="num">去年1-7月</th><th class="num">去年6-12月</th><th class="num">今年1-7月</th><th class="num">同比变化</th><th class="num">vs H2变化</th><th class="num">今年占比</th><th class="num">去年占比</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#FF2442;margin-right:6px;"></span>笔记</td>
+            <td class="num">880.3万</td>
+            <td class="num">1822.3万</td>
+            <td class="num">1133.4万</td>
+            <td class="num" style="color:#52c41a">+28.8%</td>
+            <td class="num" style="color:#FF2442">-37.8%</td>
+            <td class="num">50.9%</td>
+            <td class="num">56.9%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#4a90d9;margin-right:6px;"></span>直播</td>
+            <td class="num">506.0万</td>
+            <td class="num">826.5万</td>
+            <td class="num">902.4万</td>
+            <td class="num" style="color:#52c41a">+78.4%</td>
+            <td class="num" style="color:#52c41a">+9.2%</td>
+            <td class="num">40.5%</td>
+            <td class="num">32.7%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#eb2f96;margin-right:6px;"></span>广告</td>
+            <td class="num">6.4万</td>
+            <td class="num">120.2万</td>
+            <td class="num">261.3万</td>
+            <td class="num" style="color:#52c41a">+3992.2%</td>
+            <td class="num" style="color:#52c41a">+117.4%</td>
+            <td class="num">11.7%</td>
+            <td class="num">0.4%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#fa8c16;margin-right:6px;"></span>搜索</td>
+            <td class="num">201.8万</td>
+            <td class="num">265.1万</td>
+            <td class="num">222.4万</td>
+            <td class="num" style="color:#52c41a">+10.2%</td>
+            <td class="num" style="color:#FF2442">-16.1%</td>
+            <td class="num">10.0%</td>
+            <td class="num">13.0%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#722ed1;margin-right:6px;"></span>货架</td>
+            <td class="num">158.8万</td>
+            <td class="num">234.0万</td>
+            <td class="num">224.6万</td>
+            <td class="num" style="color:#52c41a">+41.4%</td>
+            <td class="num" style="color:#FF2442">-4.0%</td>
+            <td class="num">10.1%</td>
+            <td class="num">10.3%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#52c41a;margin-right:6px;"></span>商卡</td>
+            <td class="num">160.9万</td>
+            <td class="num">212.9万</td>
+            <td class="num">191.0万</td>
+            <td class="num" style="color:#52c41a">+18.7%</td>
+            <td class="num" style="color:#FF2442">-10.3%</td>
+            <td class="num">8.6%</td>
+            <td class="num">10.4%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#13c2c2;margin-right:6px;"></span>私域</td>
+            <td class="num">160.1万</td>
+            <td class="num">197.6万</td>
+            <td class="num">198.1万</td>
+            <td class="num" style="color:#52c41a">+23.7%</td>
+            <td class="num" style="color:#52c41a">+0.2%</td>
+            <td class="num">8.9%</td>
+            <td class="num">10.3%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 三时段环形图 -->
+    <div class="card">
+      <div class="sub-title">渠道结构变化 <span class="badge badge-h2">三时段对比</span></div>
+      <div class="donut-row">
+        <div class="donut-item">
+          <div class="donut-title">去年1-7月（同期）</div>
+          <svg viewBox="0 0 300 280" style="width:100%;max-width:300px"><path d="M 150 140 L 150.0 45.0 A 95 95 0 0 1 193.5 224.5 Z" fill="#FF2442"></path><path d="M 150 140 L 150.0 85.0 A 55 55 0 0 1 175.2 188.9 Z" fill="#fff"></path><path d="M 150 140 L 193.5 224.5 A 95 95 0 0 1 67.2 186.6 Z" fill="#4a90d9"></path><path d="M 150 140 L 175.2 188.9 A 55 55 0 0 1 102.1 167.0 Z" fill="#fff"></path><path d="M 150 140 L 67.2 186.6 A 95 95 0 0 1 55.5 130.7 Z" fill="#fa8c16"></path><path d="M 150 140 L 102.1 167.0 A 55 55 0 0 1 95.3 134.6 Z" fill="#fff"></path><path d="M 150 140 L 55.5 130.7 A 95 95 0 0 1 70.5 88.0 Z" fill="#722ed1"></path><path d="M 150 140 L 95.3 134.6 A 55 55 0 0 1 104.0 109.9 Z" fill="#fff"></path><path d="M 150 140 L 70.5 88.0 A 95 95 0 0 1 104.1 56.8 Z" fill="#52c41a"></path><path d="M 150 140 L 104.0 109.9 A 55 55 0 0 1 123.4 91.8 Z" fill="#fff"></path><path d="M 150 140 L 104.1 56.8 A 95 95 0 0 1 148.2 45.0 Z" fill="#13c2c2"></path><path d="M 150 140 L 123.4 91.8 A 55 55 0 0 1 148.9 85.0 Z" fill="#fff"></path><text x="150" y="132" text-anchor="middle" font-size="13" fill="#999">GMV</text><text x="150" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a1a">1547.2万</text><text x="150" y="166" text-anchor="middle" font-size="11" fill="#999">去年1-7月</text></svg>
+        </div>
+        <div class="donut-item">
+          <div class="donut-title">去年6-12月（H2）</div>
+          <svg viewBox="0 0 300 280" style="width:100%;max-width:300px"><path d="M 150 140 L 150.0 45.0 A 95 95 0 0 1 152.8 235.0 Z" fill="#FF2442"></path><path d="M 150 140 L 150.0 85.0 A 55 55 0 0 1 151.6 195.0 Z" fill="#fff"></path><path d="M 150 140 L 152.8 235.0 A 95 95 0 0 1 56.7 157.8 Z" fill="#4a90d9"></path><path d="M 150 140 L 151.6 195.0 A 55 55 0 0 1 96.0 150.3 Z" fill="#fff"></path><path d="M 150 140 L 56.7 157.8 A 95 95 0 0 1 55.0 138.4 Z" fill="#eb2f96"></path><path d="M 150 140 L 96.0 150.3 A 55 55 0 0 1 95.0 139.1 Z" fill="#fff"></path><path d="M 150 140 L 55.0 138.4 A 95 95 0 0 1 65.3 97.0 Z" fill="#fa8c16"></path><path d="M 150 140 L 95.0 139.1 A 55 55 0 0 1 101.0 115.1 Z" fill="#fff"></path><path d="M 150 140 L 65.3 97.0 A 95 95 0 0 1 88.7 67.4 Z" fill="#722ed1"></path><path d="M 150 140 L 101.0 115.1 A 55 55 0 0 1 114.5 98.0 Z" fill="#fff"></path><path d="M 150 140 L 88.7 67.4 A 95 95 0 0 1 118.5 50.4 Z" fill="#52c41a"></path><path d="M 150 140 L 114.5 98.0 A 55 55 0 0 1 131.8 88.1 Z" fill="#fff"></path><path d="M 150 140 L 118.5 50.4 A 95 95 0 0 1 150.0 45.0 Z" fill="#13c2c2"></path><path d="M 150 140 L 131.8 88.1 A 55 55 0 0 1 150.0 85.0 Z" fill="#fff"></path><text x="150" y="132" text-anchor="middle" font-size="13" fill="#999">GMV</text><text x="150" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a1a">2861.7万</text><text x="150" y="166" text-anchor="middle" font-size="11" fill="#999">去年6-12月</text></svg>
+        </div>
+        <div class="donut-item">
+          <div class="donut-title">今年1-7月</div>
+          <svg viewBox="0 0 300 280" style="width:100%;max-width:300px"><path d="M 150 140 L 150.0 45.0 A 95 95 0 0 1 222.5 201.3 Z" fill="#FF2442"></path><path d="M 150 140 L 150.0 85.0 A 55 55 0 0 1 192.0 175.5 Z" fill="#fff"></path><path d="M 150 140 L 222.5 201.3 A 95 95 0 0 1 73.2 196.0 Z" fill="#4a90d9"></path><path d="M 150 140 L 192.0 175.5 A 55 55 0 0 1 105.6 172.4 Z" fill="#fff"></path><path d="M 150 140 L 73.2 196.0 A 95 95 0 0 1 55.5 150.0 Z" fill="#eb2f96"></path><path d="M 150 140 L 105.6 172.4 A 55 55 0 0 1 95.3 145.8 Z" fill="#fff"></path><path d="M 150 140 L 55.5 150.0 A 95 95 0 0 1 60.4 108.3 Z" fill="#fa8c16"></path><path d="M 150 140 L 95.3 145.8 A 55 55 0 0 1 98.2 121.7 Z" fill="#fff"></path><path d="M 150 140 L 60.4 108.3 A 95 95 0 0 1 83.2 72.5 Z" fill="#722ed1"></path><path d="M 150 140 L 98.2 121.7 A 55 55 0 0 1 111.3 100.9 Z" fill="#fff"></path><path d="M 150 140 L 83.2 72.5 A 95 95 0 0 1 113.2 52.4 Z" fill="#52c41a"></path><path d="M 150 140 L 111.3 100.9 A 55 55 0 0 1 128.7 89.3 Z" fill="#fff"></path><path d="M 150 140 L 113.2 52.4 A 95 95 0 0 1 150.0 45.0 Z" fill="#13c2c2"></path><path d="M 150 140 L 128.7 89.3 A 55 55 0 0 1 150.0 85.0 Z" fill="#fff"></path><text x="150" y="132" text-anchor="middle" font-size="13" fill="#999">GMV</text><text x="150" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a1a">2226.8万</text><text x="150" y="166" text-anchor="middle" font-size="11" fill="#999">今年1-7月</text></svg>
+        </div>
+      </div>
+      <div class="legend-list">
+        <div class="legend-item"><span class="legend-dot" style="background:#FF2442"></span>笔记</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#4a90d9"></span>直播</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#eb2f96"></span>广告</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#fa8c16"></span>搜索</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#722ed1"></span>货架</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#52c41a"></span>商卡</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#13c2c2"></span>私域</div>
+      </div>
+    </div>
+
+    <!-- 逐月渠道明细 -->
+    <div class="card">
+      <div class="sub-title">逐月渠道GMV明细 <span class="badge badge-month">月度</span></div>
+      <table>
+        <thead>
+          <tr><th>渠道</th><th class="num">01月</th><th class="num">02月</th><th class="num">03月</th><th class="num">04月</th><th class="num">05月</th><th class="num">06月</th><th class="num">07月</th><th class="num">半年累计</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#FF2442;margin-right:6px;"></span>笔记</td>
+            <td class="num">268.9万</td>
+            <td class="num">186.2万</td>
+            <td class="num">242.9万</td>
+            <td class="num">98.6万</td>
+            <td class="num">104.1万</td>
+            <td class="num">106.5万</td>
+            <td class="num">126.2万</td>
+            <td class="num" style="font-weight:600">1133.4万</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#4a90d9;margin-right:6px;"></span>直播</td>
+            <td class="num">203.6万</td>
+            <td class="num">70.7万</td>
+            <td class="num">151.3万</td>
+            <td class="num">210.4万</td>
+            <td class="num">76.4万</td>
+            <td class="num">98.0万</td>
+            <td class="num">92.0万</td>
+            <td class="num" style="font-weight:600">902.4万</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#eb2f96;margin-right:6px;"></span>广告</td>
+            <td class="num">52.9万</td>
+            <td class="num">28.5万</td>
+            <td class="num">65.7万</td>
+            <td class="num">31.1万</td>
+            <td class="num">15.7万</td>
+            <td class="num">23.3万</td>
+            <td class="num">44.1万</td>
+            <td class="num" style="font-weight:600">261.3万</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#fa8c16;margin-right:6px;"></span>搜索</td>
+            <td class="num">37.4万</td>
+            <td class="num">23.9万</td>
+            <td class="num">38.3万</td>
+            <td class="num">32.9万</td>
+            <td class="num">29.1万</td>
+            <td class="num">29.6万</td>
+            <td class="num">31.1万</td>
+            <td class="num" style="font-weight:600">222.4万</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#722ed1;margin-right:6px;"></span>货架</td>
+            <td class="num">43.7万</td>
+            <td class="num">23.7万</td>
+            <td class="num">35.5万</td>
+            <td class="num">35.4万</td>
+            <td class="num">25.7万</td>
+            <td class="num">30.1万</td>
+            <td class="num">30.5万</td>
+            <td class="num" style="font-weight:600">224.6万</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#52c41a;margin-right:6px;"></span>商卡</td>
+            <td class="num">32.2万</td>
+            <td class="num">21.3万</td>
+            <td class="num">30.8万</td>
+            <td class="num">25.2万</td>
+            <td class="num">25.4万</td>
+            <td class="num">28.1万</td>
+            <td class="num">28.0万</td>
+            <td class="num" style="font-weight:600">191.0万</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#13c2c2;margin-right:6px;"></span>私域</td>
+            <td class="num">40.0万</td>
+            <td class="num">16.3万</td>
+            <td class="num">30.8万</td>
+            <td class="num">38.1万</td>
+            <td class="num">20.2万</td>
+            <td class="num">31.5万</td>
+            <td class="num">21.2万</td>
+            <td class="num" style="font-weight:600">198.1万</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 逐月渠道占比 -->
+    <div class="card">
+      <div class="sub-title">逐月渠道占比变化 <span class="badge badge-month">结构趋势</span></div>
+      <table>
+        <thead>
+          <tr><th>渠道</th><th class="num">01月</th><th class="num">02月</th><th class="num">03月</th><th class="num">04月</th><th class="num">05月</th><th class="num">06月</th><th class="num">07月</th><th class="num">半年均值</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#FF2442;margin-right:6px;"></span>笔记</td>
+            <td class="num">53.3%</td>
+            <td class="num">66.9%</td>
+            <td class="num">57.2%</td>
+            <td class="num">29.5%</td>
+            <td class="num">50.6%</td>
+            <td class="num">45.8%</td>
+            <td class="num">51.3%</td>
+            <td class="num" style="font-weight:600">50.6%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#4a90d9;margin-right:6px;"></span>直播</td>
+            <td class="num">40.3%</td>
+            <td class="num">25.4%</td>
+            <td class="num">35.6%</td>
+            <td class="num">63.0%</td>
+            <td class="num">37.1%</td>
+            <td class="num">42.1%</td>
+            <td class="num">37.4%</td>
+            <td class="num" style="font-weight:600">40.1%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#eb2f96;margin-right:6px;"></span>广告</td>
+            <td class="num">10.5%</td>
+            <td class="num">10.2%</td>
+            <td class="num">15.4%</td>
+            <td class="num">9.3%</td>
+            <td class="num">7.6%</td>
+            <td class="num">10.0%</td>
+            <td class="num">17.9%</td>
+            <td class="num" style="font-weight:600">11.6%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#fa8c16;margin-right:6px;"></span>搜索</td>
+            <td class="num">7.4%</td>
+            <td class="num">8.6%</td>
+            <td class="num">9.0%</td>
+            <td class="num">9.8%</td>
+            <td class="num">14.1%</td>
+            <td class="num">12.7%</td>
+            <td class="num">12.6%</td>
+            <td class="num" style="font-weight:600">10.6%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#722ed1;margin-right:6px;"></span>货架</td>
+            <td class="num">8.7%</td>
+            <td class="num">8.5%</td>
+            <td class="num">8.4%</td>
+            <td class="num">10.6%</td>
+            <td class="num">12.5%</td>
+            <td class="num">12.9%</td>
+            <td class="num">12.4%</td>
+            <td class="num" style="font-weight:600">10.6%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#52c41a;margin-right:6px;"></span>商卡</td>
+            <td class="num">6.4%</td>
+            <td class="num">7.6%</td>
+            <td class="num">7.2%</td>
+            <td class="num">7.5%</td>
+            <td class="num">12.3%</td>
+            <td class="num">12.1%</td>
+            <td class="num">11.4%</td>
+            <td class="num" style="font-weight:600">9.2%</td>
+          </tr>
+          <tr>
+            <td class="metric-name"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#13c2c2;margin-right:6px;"></span>私域</td>
+            <td class="num">7.9%</td>
+            <td class="num">5.8%</td>
+            <td class="num">7.2%</td>
+            <td class="num">11.4%</td>
+            <td class="num">9.8%</td>
+            <td class="num">13.5%</td>
+            <td class="num">8.6%</td>
+            <td class="num" style="font-weight:600">9.2%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="insight">
+      <strong>渠道诊断：</strong>笔记和直播是两大支柱渠道，今年合计贡献91.4%的GMV。笔记GMV同比+28.8%（880万→1133万），但占比从56.9%降到50.9%，说明笔记仍在增长但权重在让位给直播——直播同比+78.4%（506万→902万），占比从32.7%升到40.5%，是增速最快的渠道。广告渠道从去年同期的几乎为零（6.4万，0.4%）跃至今年的261万（11.7%），是全新增量。搜索渠道同比+10.2%但占比从13.0%降至10.0%。vs去年下半年看，笔记-37.8%、直播+9.2%、广告+117.4%——去年下半年大促季笔记爆发力极强（去年9月笔记GMV 521万为全年峰值），今年上半年笔记回落到常态水平；而直播在上半年反而超过了下半年，说明直播已从辅助变为稳定基本盘。逐月看，4月是个拐点——直播首次超越笔记（210万 vs 99万，直播占比63%），之后5-7月笔记回升但直播维持高位，两渠道趋于均衡。广告投放波动大（1月53万→5月16万→7月44万），与大促节奏相关。
+    </div>
+    <div class="note">注：各渠道GMV按触点归因统计，存在交叉（同一订单可能被多个渠道触达），故渠道加总≠总GMV，占比加总&gt;100%属正常口径。</div>
+  </div>
+
+  <!-- ════════ 模块三：商笔漏斗拆解 ════════ -->
+  <div class="section">
+    <div class="section-title">三、商品笔记漏斗拆解</div>
+    <div class="card">
+      <div class="sub-title">漏斗各环节绝对值 <span class="badge badge-yoy">含同比+区间对比</span></div>
+      <table>
+        <thead>
+          <tr><th>漏斗环节</th><th class="num">去年1-7月</th><th class="num">去年6-12月</th><th class="num">今年1-7月</th><th class="num">同比变化</th><th class="num">vs H2变化</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="metric-name">新发商笔数</td>
+            <td class="num">1,128</td>
+            <td class="num">3,644</td>
+            <td class="num">5,188</td>
+            <td class="num" style="color:#52c41a">+359.9%</td>
+            <td class="num" style="color:#52c41a">+42.4%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">新发普通笔记数</td>
+            <td class="num">288</td>
+            <td class="num">786</td>
+            <td class="num">1,460</td>
+            <td class="num" style="color:#52c41a">+406.9%</td>
+            <td class="num" style="color:#52c41a">+85.8%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商笔曝光PV</td>
+            <td class="num">16000.2万</td>
+            <td class="num">42611.3万</td>
+            <td class="num">29487.9万</td>
+            <td class="num" style="color:#52c41a">+84.3%</td>
+            <td class="num" style="color:#FF2442">-30.8%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商笔阅读PV</td>
+            <td class="num">3142.4万</td>
+            <td class="num">4291.8万</td>
+            <td class="num">3533.3万</td>
+            <td class="num" style="color:#52c41a">+12.4%</td>
+            <td class="num" style="color:#FF2442">-17.7%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商卡曝光PV</td>
+            <td class="num">3238.8万</td>
+            <td class="num">3530.9万</td>
+            <td class="num">2344.8万</td>
+            <td class="num" style="color:#FF2442">-27.6%</td>
+            <td class="num" style="color:#FF2442">-33.6%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商卡点击PV</td>
+            <td class="num">146.3万</td>
+            <td class="num">275.7万</td>
+            <td class="num">191.5万</td>
+            <td class="num" style="color:#52c41a">+30.9%</td>
+            <td class="num" style="color:#FF2442">-30.5%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商笔购买UV</td>
+            <td class="num">118,571</td>
+            <td class="num">267,724</td>
+            <td class="num">194,890</td>
+            <td class="num" style="color:#52c41a">+64.4%</td>
+            <td class="num" style="color:#FF2442">-27.2%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商笔新客数</td>
+            <td class="num">85,500</td>
+            <td class="num">190,198</td>
+            <td class="num">120,661</td>
+            <td class="num" style="color:#52c41a">+41.1%</td>
+            <td class="num" style="color:#FF2442">-36.6%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">商笔GMV</td>
+            <td class="num">834.2万</td>
+            <td class="num">1780.8万</td>
+            <td class="num">1090.3万</td>
+            <td class="num" style="color:#52c41a">+30.7%</td>
+            <td class="num" style="color:#FF2442">-38.8%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 漏斗效率指标 -->
+    <div class="card">
+      <div class="sub-title">漏斗效率指标 <span class="badge badge-h2">三时段对比</span></div>
+      <table>
+        <thead>
+          <tr><th>效率指标</th><th class="num">去年1-7月</th><th class="num">去年6-12月</th><th class="num">今年1-7月</th><th class="num">同比变化</th><th class="num">vs H2变化</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="metric-name">阅读率（阅读/曝光）</td>
+            <td class="num">19.64%</td>
+            <td class="num">10.07%</td>
+            <td class="num">11.98%</td>
+            <td class="num" style="color:#FF2442">-39.0%</td>
+            <td class="num" style="color:#52c41a">+19.0%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">购买转化率（购买UV/点击PV）</td>
+            <td class="num">8.10%</td>
+            <td class="num">9.71%</td>
+            <td class="num">10.18%</td>
+            <td class="num" style="color:#52c41a">+25.6%</td>
+            <td class="num" style="color:#52c41a">+4.8%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">客单价（GMV/购买UV）</td>
+            <td class="num">70.4</td>
+            <td class="num">66.5</td>
+            <td class="num">55.9</td>
+            <td class="num" style="color:#FF2442">-20.5%</td>
+            <td class="num" style="color:#FF2442">-15.9%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">GPM（GMV/曝光PV×1000）</td>
+            <td class="num">52.14</td>
+            <td class="num">41.79</td>
+            <td class="num">36.97</td>
+            <td class="num" style="color:#FF2442">-29.1%</td>
+            <td class="num" style="color:#FF2442">-11.5%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <div class="sub-title">逐月漏斗效率 <span class="badge badge-month">2026年1-7月</span></div>
+      <table>
+        <thead>
+          <tr><th>指标</th><th class="num">01月</th><th class="num">02月</th><th class="num">03月</th><th class="num">04月</th><th class="num">05月</th><th class="num">06月</th><th class="num">07月</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="metric-name">阅读率</td>
+            <td class="num">11.28%</td>
+            <td class="num">10.88%</td>
+            <td class="num">11.31%</td>
+            <td class="num">14.45%</td>
+            <td class="num">12.43%</td>
+            <td class="num">12.26%</td>
+            <td class="num">13.95%</td>
+          </tr>
+          <tr>
+          </tr><tr>
+            <td class="metric-name">转化率</td>
+            <td class="num">10.52%</td>
+            <td class="num">9.94%</td>
+            <td class="num">10.57%</td>
+            <td class="num">10.03%</td>
+            <td class="num">10.05%</td>
+            <td class="num">9.85%</td>
+            <td class="num">9.81%</td>
+          </tr>
+          <tr>
+            <td class="metric-name">客单价</td>
+            <td class="num">58.8</td>
+            <td class="num">55.9</td>
+            <td class="num">63.8</td>
+            <td class="num">49.8</td>
+            <td class="num">51.7</td>
+            <td class="num">51.3</td>
+            <td class="num">50.4</td>
+          </tr>
+          <tr>
+            <td class="metric-name">GPM</td>
+            <td class="num">41.07</td>
+            <td class="num">30.18</td>
+            <td class="num">40.64</td>
+            <td class="num">39.51</td>
+            <td class="num">39.61</td>
+            <td class="num">37.52</td>
+            <td class="num">31.61</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="insight">
+      <strong>商笔漏斗诊断：</strong>从绝对值看，新发商笔5188篇（同比+360%，去年仅1128篇），新发普通笔记1664篇（同比大幅增长），内容产出大幅增加。曝光PV同比+84.3%（1.6亿→2.95亿），阅读PV +12.4%、商卡点击PV +30.9%、购买UV +64.4%、GMV +30.7%——全链路都在增长，但曝光增长远快于下游，说明流量池在扩大但效率在稀释。从效率看，阅读率从19.64%降到11.98%（-39.0%），是漏斗最大瓶颈——曝光扩大84%但阅读只涨12%，内容吸引力跟不上流量扩张速度。购买转化率从8.10%升到10.18%（+25.7%），点击后购买承接不错。但客单价从70.4元降到55.9元（-20.0%），GPM从52.14降到36.97（-29.1%）——客单价下滑拖累了GPM，使得"曝光扩大84%→GMV只涨31%"的投入产出比不理想。vs去年下半年，新发商笔+42.5%，GPM -11.6%，说明今年上半年商笔变现效率不如去年下半年大促季。核心建议：①提升阅读率回到15%+（优化笔记封面和标题，提高内容吸引力）；②稳定客单价（当前55.9元偏低，可通过组合装/满减提升件单价）；③GPM是终极指标，从36.97提升至50+才能让扩大的曝光真正变现。
+    </div>
+  </div>
+
+  <!-- ════════ 模块四：7月对比：中信童书 vs 接力出版社 ════════ -->
+  <div class="section">
+    <div class="section-title">四、7月对比：中信童书旗舰店 vs 接力出版社的店</div>
+    <div class="card">
+      <div class="sub-title">整体经营情况对比 <span class="badge badge-yoy">2026年7月</span></div>
+      <table>
+        <thead>
+          <tr><th>指标</th><th class="num">中信童书旗舰店</th><th class="num">接力出版社的店</th><th class="num">差异</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="metric-name">GMV</td><td class="num">246.2万</td><td class="num">248.6万</td><td class="num" style="color:#FF2442">-1.0%</td></tr>
+          <tr><td class="metric-name">购买UV</td><td class="num">33,823</td><td class="num">51,381</td><td class="num" style="color:#FF2442">-34.2%</td></tr>
+          <tr><td class="metric-name">新客数</td><td class="num">17,923</td><td class="num">48,074</td><td class="num" style="color:#FF2442">-62.7%</td></tr>
+          <tr><td class="metric-name">老客数</td><td class="num">15,900</td><td class="num">3,307</td><td class="num" style="color:#52c41a">+380.8%</td></tr>
+          <tr><td class="metric-name">新客占比</td><td class="num">53.0%</td><td class="num">93.6%</td><td class="num">—</td></tr>
+          <tr><td class="metric-name">曝光UV</td><td class="num">397.7万</td><td class="num">296.9万</td><td class="num" style="color:#52c41a">+33.9%</td></tr>
+          <tr><td class="metric-name">订单数</td><td class="num">35,939</td><td class="num">52,115</td><td class="num" style="color:#FF2442">-31.0%</td></tr>
+          <tr><td class="metric-name">客单价（元）</td><td class="num">72.8</td><td class="num">48.4</td><td class="num" style="color:#52c41a">+50.4%</td></tr>
+          <tr><td class="metric-name">购买转化率</td><td class="num">0.85%</td><td class="num">1.73%</td><td class="num">—</td></tr>
+          <tr><td class="metric-name">粉丝数</td><td class="num">32.3万</td><td class="num">6.7万</td><td class="num" style="color:#52c41a">+381.6%</td></tr>
+          <tr><td class="metric-name">店铺评分</td><td class="num">4.7</td><td class="num">4.8</td><td class="num">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <div class="sub-title">渠道GMV结构对比 <span class="badge badge-h2">7月</span></div>
+      <table>
+        <thead>
+          <tr><th>渠道</th><th class="num">中信童书</th><th class="num">占比</th><th class="num">接力出版社</th><th class="num">占比</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="metric-name">笔记</td><td class="num">126.2万</td><td class="num">51.3%</td><td class="num">219.0万</td><td class="num">88.1%</td></tr>
+          <tr><td class="metric-name">直播</td><td class="num">92.0万</td><td class="num">37.4%</td><td class="num">14.3万</td><td class="num">5.8%</td></tr>
+          <tr><td class="metric-name">广告</td><td class="num">44.1万</td><td class="num">17.9%</td><td class="num">7.2万</td><td class="num">2.9%</td></tr>
+          <tr><td class="metric-name">搜索</td><td class="num">31.1万</td><td class="num">12.6%</td><td class="num">15.8万</td><td class="num">6.4%</td></tr>
+          <tr><td class="metric-name">货架</td><td class="num">30.5万</td><td class="num">12.4%</td><td class="num">28.0万</td><td class="num">11.3%</td></tr>
+          <tr><td class="metric-name">商卡</td><td class="num">28.0万</td><td class="num">11.4%</td><td class="num">15.3万</td><td class="num">6.2%</td></tr>
+          <tr><td class="metric-name">私域</td><td class="num">21.2万</td><td class="num">8.6%</td><td class="num">9.9万</td><td class="num">4.0%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <div class="sub-title">商笔漏斗各环节对比 <span class="badge badge-yoy">7月</span></div>
+      <table>
+        <thead>
+          <tr><th>漏斗环节</th><th class="num">中信童书</th><th class="num">接力出版社</th><th class="num">差异</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="metric-name">新发商笔数</td><td class="num">601</td><td class="num">783</td><td class="num" style="color:#FF2442">-23.2%</td></tr>
+          <tr><td class="metric-name">新发普通笔记数</td><td class="num">106</td><td class="num">112</td><td class="num" style="color:#FF2442">-5.4%</td></tr>
+          <tr><td class="metric-name">商笔曝光PV</td><td class="num">3796.3万</td><td class="num">6667.3万</td><td class="num" style="color:#FF2442">-43.1%</td></tr>
+          <tr><td class="metric-name">商笔阅读PV</td><td class="num">529.4万</td><td class="num">575.1万</td><td class="num" style="color:#FF2442">-7.9%</td></tr>
+          <tr><td class="metric-name">商卡点击PV</td><td class="num">24.3万</td><td class="num">37.5万</td><td class="num" style="color:#FF2442">-35.3%</td></tr>
+          <tr><td class="metric-name">商笔购买UV</td><td class="num">23,817</td><td class="num">46,169</td><td class="num" style="color:#FF2442">-48.4%</td></tr>
+          <tr><td class="metric-name">商笔新客数</td><td class="num">14,279</td><td class="num">44,142</td><td class="num" style="color:#FF2442">-67.7%</td></tr>
+          <tr><td class="metric-name">商笔GMV</td><td class="num">120.0万</td><td class="num">215.9万</td><td class="num" style="color:#FF2442">-44.4%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <div class="sub-title">商笔漏斗效率对比 <span class="badge badge-h2">7月</span></div>
+      <table>
+        <thead>
+          <tr><th>效率指标</th><th class="num">中信童书</th><th class="num">接力出版社</th><th class="num">差异</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="metric-name">阅读率（阅读/曝光）</td><td class="num">13.95%</td><td class="num">8.63%</td><td class="num" style="color:#52c41a">+61.7%</td></tr>
+          <tr><td class="metric-name">购买转化率（购买/点击）</td><td class="num">9.81%</td><td class="num">12.31%</td><td class="num" style="color:#FF2442">-20.3%</td></tr>
+          <tr><td class="metric-name">客单价（GMV/购买UV）</td><td class="num">50.4</td><td class="num">46.8</td><td class="num" style="color:#52c41a">+7.7%</td></tr>
+          <tr><td class="metric-name">GPM（GMV/曝光×1000）</td><td class="num">31.61</td><td class="num">32.38</td><td class="num" style="color:#FF2442">-2.4%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="insight">
+      <strong>7月对比诊断：</strong>GMV体量基本持平（中信246.2万 vs 接力248.6万，差1.0%），但底层结构差异巨大。① 整体经营：接力购买UV 5.1万远超中信3.4万（+51.7%），但客单价中信72.8元远高于接力48.4元——接力走"低客单+高单量"路线，中信走"高客单+低单量"路线。新客占比接力93.6% vs 中信53.0%，接力是纯新客驱动的店。② 渠道结构：接力笔记GMV 219万（88.1%），直播仅14.3万（5.8%）；中信笔记126.2万（51.3%），直播92万（37.4%）——中信直播能力更强，但接力的笔记内容驱动更极致。③ 商笔漏斗：中信新发商笔601篇少于接力的783篇（-23.2%），但接力曝光PV 6667万远超中信3796万（+75.6%）——单篇笔记效率接力远高（接力2.76万曝光/篇 vs 中信0.63万曝光/篇）。阅读率中信13.95%高于接力8.63%，但接力购买转化率12.31%高于中信9.81%。GPM两者接近（中信31.61 vs 接力32.38），但实现路径完全不同：中信靠高阅读率+高客单价，接力靠高曝光+高转化率。核心借鉴：①学习接力的单篇笔记效率（优化内容质量而非增加篇数）；②学习接力的新客拉新能力（笔记内容扩展泛人群）；③保持中信的直播和客单价优势。
+    </div>
+  </div>
+    数据来源：redcdm.dm_seller_metrics_1d_di · seller_id=611242a58307dc000163f13c · 生成时间：2026-08-11
+  </div>
+
+
+
+    <div class="footer">
+    数据来源：redcdm.dm_seller_metrics_1d_di · seller_id=611242a58307dc000163f13c · 生成时间：2026-08-11
+  </div>
+
+
+
+
+
+</body></html>
